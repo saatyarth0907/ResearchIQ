@@ -9,6 +9,27 @@ Economic datasets and forecasting scripts often live in disconnected notebooks.
 ResearchIQ connects ingestion, a relational database, a validated API and a
 readable dashboard. It is an educational prototype, not an official forecast.
 
+## Project snapshot
+
+| Dashboard page | What you can explore |
+| --- | --- |
+| **Overview** | Latest inflation, historical average, highest recorded rate and annual trends for one country. |
+| **Country Comparison** | Inflation charts and descriptive statistics across selected economies. |
+| **AI Forecasting** | A one-year Ridge prediction compared with historical observations and a last-value baseline. |
+| **Research Reports** | Imported research JSON, findings, evidence IDs and limitations; automatic generation is not implemented. |
+| **System Health** | Backend availability, database connectivity and model-loading status. |
+
+**Coverage:** India, United States, Germany, Japan and Brazil. The included
+snapshot contains 308 annual observations spanning 1960–2025 overall, with
+different coverage by country.
+
+**Data flow:** World Bank → CSV → PostgreSQL → FastAPI → Streamlit.
+Training reads the CSV and produces a local model consumed by FastAPI.
+
+**Current stage:** Local educational prototype. Forecast accuracy is not
+established for the saved model; retrieval, Ollama and automated research
+remain future work. See [Screenshots](#screenshots) for visual preview status.
+
 ## Implemented features
 
 - Paginated World Bank ingestion, validated CSV transformations and transactional
