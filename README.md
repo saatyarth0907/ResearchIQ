@@ -265,3 +265,13 @@ mobile readability review; automated page tests do not prove visual contrast.
    monitoring. The current services are intended for local development.
 
 See [AUDIT_REPORT.md](AUDIT_REPORT.md) for executed validation and file changes.
+
+---
+
+<div align="center">
+
+**◈ ResearchIQ · A project by [Satyarth](https://github.com/saatyarth0907)**
+
+*Curiosity asks the question. Data tells the story.*
+
+</div>
