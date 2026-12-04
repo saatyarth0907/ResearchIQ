@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchiq"
+version = "0.3.0"
+description = "Economic research dashboard and experimental inflation forecasting"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pandas>=2.2,<3", "numpy>=1.26,<3", "scikit-learn==1.6.1",
+  "joblib>=1.4,<2", "fastapi>=0.115,<1", "pydantic>=2.10,<3",
+  "uvicorn>=0.34,<1", "sqlalchemy>=2.0,<3", "psycopg[binary]>=3.2,<4",
+  "requests>=2.32,<3", "streamlit>=1.50,<2", "plotly>=6,<8",
+  "python-dotenv>=1,<2", "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+rag = ["pymupdf>=1.25,<2", "sentence-transformers>=3.4,<6", "pgvector>=0.3,<1"]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1", "ruff>=0.9,<1", "mypy>=1.14,<2", "pandas-stubs", "types-requests"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: tests requiring explicitly enabled external services"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+check_untyped_defs = true

@@ -1,0 +1,13 @@
+.git
+.venv*
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.env
+.env.*
+!.env.example
+data/documents
+reports/generated
+notebooks
+models/*.joblib
+models/*.json
