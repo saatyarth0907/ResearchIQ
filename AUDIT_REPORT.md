@@ -195,16 +195,3 @@ git push -u origin main
 These commands have **not** been executed. `git diff --check` on an unstaged,
 untracked repository cannot assess candidate content; Ruff/compilation/text scans
 were run independently. The staged review above is necessary after `git add`.
-
-## E. Prioritized next improvements
-
-1. Browser QA at desktop/mobile widths, dropdown states and chart legends; run
-   Docker config/build/start checks on a Docker-enabled machine.
-2. Diagnose poor Ridge performance across inflation regimes/countries; retain
-   persistence as the benchmark, add rolling temporal folds and save provenance.
-3. Add versioned migrations and PostgreSQL integration tests in an isolated
-   disposable database for real rollback/upsert/constraint verification.
-4. Implement document hashing, indexing, source/page metadata and retrieval before
-   adding Ollama generation. Evaluate factual grounding separately from JSON form.
-5. Add authentication, limits, HTTPS, backup/restore exercises, observability and
-   dependency vulnerability scanning before any public hosted deployment.
